@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #020617; /* Slate 950 - Deepest Dark */
+  --color-brand-secondary: #0f172a; /* Slate 900 */
+  --color-brand-accent: #38bdf8; /* Sky 400 - Vibrant Cyan */
+  --color-brand-success: #10b981; /* Emerald 500 */
+  --color-brand-surface: #1e293b; /* Slate 800 */
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-primary text-slate-300 antialiased selection:bg-sky-500/30 selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight font-bold text-white;
+  }
+}
+
+.clinical-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(56, 189, 248, 0.05) 1px, transparent 0);
+  background-size: 40px 40px;
+}
